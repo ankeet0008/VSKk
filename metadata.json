@@ -1,0 +1,8 @@
+{
+  "name": "Vivekananda Shikya Kendra",
+  "description": "Vivekananda Shikya Kendra, Kuruda, Balasore, Odisha — Academics, Character, and Sports from Nursery to Class X since 1998.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
